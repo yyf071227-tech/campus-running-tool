@@ -1,0 +1,35 @@
+name: assemble-mac-release
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  assemble-mac:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download 9 parts from release v1.1.1
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p parts && cd parts
+          for i in 01 02 03 04 05 06 07 08 09; do
+            gh release download v1.1.1 --repo "$GITHUB_REPOSITORY" --pattern "mac-v1.1.1-part${i}.bin" --dir .
+          done
+          ls -l
+      - name: Join parts and verify SHA-256
+        run: |
+          set -euo pipefail
+          cat parts/mac-v1.1.1-part*.bin > "校园跑助手_Mac买断版(含教程).zip"
+          echo "50a66841a1b9d34cb8c0ded8e86272bfaabfd9abf1490f57383ea7dbee33a181  校园跑助手_Mac买断版(含教程).zip" > SHA256.txt
+          sha256sum -c SHA256.txt
+          ls -l "校园跑助手_Mac买断版(含教程).zip"
+      - name: Upload assembled full zip to release v1.1.1
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release upload v1.1.1 "校园跑助手_Mac买断版(含教程).zip" --repo "$GITHUB_REPOSITORY" --clobber
