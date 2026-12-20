@@ -1,10 +1,11 @@
 {
   "version": "1.1.1",
-  "released_at": "2026-12-20 19:39:27",
-  "changelog": "【v1.1.1 验证守卫：人脸/滑块/验证码自动暂停与自动继续】\n1. 跑步中自动识别人脸识别、滑块、验证码等安全验证弹窗：自动暂停并原地驻留，响铃+气泡通知提醒，完成后自动继续跑\n2. 本次同时兼容 Windows 买断版与双机定制版一键更新（自动识别版本，不用重装、不用重新激活）\n3. 更新服务全新升级，检查更新与一键更新更稳定\n4. 更新使用教程（验证守卫说明）",
+  "released_at": "2026-12-20 19:48:42",
+  "changelog": "【v1.1.1 验证守卫：人脸/滑块/验证码自动暂停与自动继续】\n1. 跑步中自动识别人脸识别、滑块、验证码等安全验证弹窗：自动暂停并原地驻留，响铃+气泡通知提醒，完成后自动继续跑\n2. 本次同时兼容 Windows 买断版与双机定制版一键更新（自动识别版本，不用重装、不用重新激活）\n3. 更新服务全新升级：检查更新与一键更新更稳定，下载支持断点续传与完整包 SHA-256 校验（网络波动也能稳妥更新）\n4. 更新使用教程（验证守卫说明）",
   "win_patch_url": "https://github.com/yyf071227-tech/campus-running-tool/releases/download/v1.1.1/win_app_patch.zip",
-  "win_patch_sha256": "fa031354471d6352317a6f831de65b4962aa1de7d2c568542ff27d26e94d5706",
+  "win_patch_sha256": "050d3535d0802322c50463e5b9d193753d275c9a99a226b4108ecc81ba05ca52",
   "mac_zip_url": "https://github.com/yyf071227-tech/campus-running-tool/releases/download/v1.1.1/campusrun-mac-v1.1.1.zip",
   "mac_studio_zip_url": "",
-  "force": false
+  "force": false,
+  "mac_zip_sha256": "320785fad2054622b74ba4797b5e5be4bd614eaa613a2f5e1f3bfc5765c24fc5"
 }
