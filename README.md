@@ -1,7 +1,7 @@
 # 校园跑助手 · 在线更新与发布仓库
 
 本仓库只放**在线更新清单**与 **Windows 轻量热补丁**（`update_manifest.json`、`win_app_patch.zip`）。
-完整的 Windows / macOS 客户安装包请到本仓库的 [Releases](../../releases) 页面或向卖家获取。
+Windows 完整安装包向卖家获取；macOS 完整安装包可从本仓库的 [Releases](../../releases/tag/v1.1.1) 下载，或向卖家获取。
 
 ## 当前版本 v1.1.1（验证守卫）
 
