@@ -14,7 +14,7 @@
 
 - 在线更新清单：`https://raw.githubusercontent.com/yyf071227-tech/campus-running-tool/master/update_manifest.json`
 - Windows 热补丁：`https://github.com/yyf071227-tech/campus-running-tool/releases/download/v1.1.1/win_app_patch.zip`
-- macOS 完整包：见 [v1.1.1 Release](../../releases/tag/v1.1.1) 的附件 `校园跑助手_Mac买断版(含教程).zip`
+- macOS 完整包（v1.1.1，89.5MB）：`https://github.com/yyf071227-tech/campus-running-tool/releases/download/v1.1.1/campusrun-mac-v1.1.1.zip`
 
 ## 说明
 
