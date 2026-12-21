@@ -1,15 +1,15 @@
 {
   "version": "1.2.0",
-  "released_at": "2026-12-21 22:02:39",
-  "changelog": "【v1.2.0 重磅升级：一键识屏锁校 + 自动画真人可跑范围】\n1. 新增【🪄 一键识屏锁校+自动画真人范围】按钮（通杀独立跑步 App 与微信小程序）：自动识别屏幕里的大学/校区/目标里程/配速\n2. 本地高德瓦片地形分析：自动避开湖泊/水域、贴合校园道路网生成自然不重样闭环，操场模式自动识别草坪朝向角贴合 400m 跑道\n3. 地图新增半透明翠绿「已锁定安全可跑范围」围栏，并自动稳住起点定位（开跑前手机信号满格）\n4. 修复 Mac 工作台漏接验证守卫（人脸/滑块自动暂停与续跑），升级 GitHub 多路径自动更新源（支持断点续传与 SHA-256 校验）",
+  "released_at": "2026-12-21 22:08:07",
+  "changelog": "【v1.2.0 重磅升级：一键识屏锁校 + 自动画真人可跑范围】\n1. 新增【🪄 一键识屏锁校+自动画真人范围】按钮（通杀独立跑步 App 与微信小程序）：自动识别屏幕里的大学/校区/目标里程/配速\n2. 本地高德瓦片地形分析：自动避开湖泊/水域、贴合校园道路网生成自然不重样闭环，操场模式自动识别草坪朝向角贴合 400m 跑道\n3. 地图新增半透明翠绿「已锁定安全可跑范围」围栏，并自动稳住起点定位（开跑前手机信号满格）\n4. 修复 Mac 工作台漏接验证守卫（人脸/滑块自动暂停与续跑），升级 GitHub 双路径稳定更新源（支持断点续传与 SHA-256 校验）\n5. 全部使用教程已同步更新 v1.2.0 图文指引",
   "force": false,
   "win_patch_url": "https://github.com/yyf071227-tech/campus-running-tool/releases/download/v1.2.0/win_app_patch.zip",
   "win_patch_backup_urls": [
     "https://raw.githubusercontent.com/yyf071227-tech/campus-running-tool/master/win_app_patch.zip"
   ],
-  "win_patch_sha256": "f0d18d0440b880673d025325960ab401c9cdd4d3e299cf5ba27f57fdd5a0ce19",
+  "win_patch_sha256": "9c865c4361db6158bcab8e4deb8cc018102821b325b2cdd6ee8fcf26e5aea204",
   "mac_zip_url": "https://github.com/yyf071227-tech/campus-running-tool/releases/download/v1.2.0/campusrun-mac-v1.2.0.zip",
   "mac_zip_backup_urls": [],
-  "mac_zip_sha256": "3a8bd8c58d3aeaa7df4762fbb7fbb772a623cf2f29f79178695a9d1bdaecbc09",
+  "mac_zip_sha256": "b1551c1a29cc4d4d1cb784c984c8d73aad8cf9fb80066e815e48cfc4b3e9673c",
   "mac_studio_zip_url": ""
 }
