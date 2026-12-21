@@ -1,11 +1,15 @@
 {
-  "version": "1.1.1",
-  "released_at": "2026-12-20 19:48:42",
-  "changelog": "【v1.1.1 验证守卫：人脸/滑块/验证码自动暂停与自动继续】\n1. 跑步中自动识别人脸识别、滑块、验证码等安全验证弹窗：自动暂停并原地驻留，响铃+气泡通知提醒，完成后自动继续跑\n2. 本次同时兼容 Windows 买断版与双机定制版一键更新（自动识别版本，不用重装、不用重新激活）\n3. 更新服务全新升级：检查更新与一键更新更稳定，下载支持断点续传与完整包 SHA-256 校验（网络波动也能稳妥更新）\n4. 更新使用教程（验证守卫说明）",
-  "win_patch_url": "https://github.com/yyf071227-tech/campus-running-tool/releases/download/v1.1.1/win_app_patch.zip",
-  "win_patch_sha256": "050d3535d0802322c50463e5b9d193753d275c9a99a226b4108ecc81ba05ca52",
-  "mac_zip_url": "https://github.com/yyf071227-tech/campus-running-tool/releases/download/v1.1.1/campusrun-mac-v1.1.1.zip",
-  "mac_studio_zip_url": "",
+  "version": "1.2.0",
+  "released_at": "2026-12-21 22:02:39",
+  "changelog": "【v1.2.0 重磅升级：一键识屏锁校 + 自动画真人可跑范围】\n1. 新增【🪄 一键识屏锁校+自动画真人范围】按钮（通杀独立跑步 App 与微信小程序）：自动识别屏幕里的大学/校区/目标里程/配速\n2. 本地高德瓦片地形分析：自动避开湖泊/水域、贴合校园道路网生成自然不重样闭环，操场模式自动识别草坪朝向角贴合 400m 跑道\n3. 地图新增半透明翠绿「已锁定安全可跑范围」围栏，并自动稳住起点定位（开跑前手机信号满格）\n4. 修复 Mac 工作台漏接验证守卫（人脸/滑块自动暂停与续跑），升级 GitHub 多路径自动更新源（支持断点续传与 SHA-256 校验）",
   "force": false,
-  "mac_zip_sha256": "320785fad2054622b74ba4797b5e5be4bd614eaa613a2f5e1f3bfc5765c24fc5"
+  "win_patch_url": "https://github.com/yyf071227-tech/campus-running-tool/releases/download/v1.2.0/win_app_patch.zip",
+  "win_patch_backup_urls": [
+    "https://raw.githubusercontent.com/yyf071227-tech/campus-running-tool/master/win_app_patch.zip"
+  ],
+  "win_patch_sha256": "f0d18d0440b880673d025325960ab401c9cdd4d3e299cf5ba27f57fdd5a0ce19",
+  "mac_zip_url": "https://github.com/yyf071227-tech/campus-running-tool/releases/download/v1.2.0/campusrun-mac-v1.2.0.zip",
+  "mac_zip_backup_urls": [],
+  "mac_zip_sha256": "3a8bd8c58d3aeaa7df4762fbb7fbb772a623cf2f29f79178695a9d1bdaecbc09",
+  "mac_studio_zip_url": ""
 }
