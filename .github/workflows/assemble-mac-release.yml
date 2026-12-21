@@ -10,26 +10,33 @@ jobs:
   assemble-mac:
     runs-on: ubuntu-latest
     steps:
-      - name: Download 9 parts from release v1.1.1
+      - name: Download parts from release v1.2.1
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           mkdir -p parts && cd parts
-          for i in 01 02 03 04 05 06 07 08 09; do
-            gh release download v1.1.1 --repo "$GITHUB_REPOSITORY" --pattern "mac-v1.1.1-part${i}.bin" --dir .
-          done
+          gh release download v1.2.1 --repo "$GITHUB_REPOSITORY" --pattern "mac-v1.2.1-part*.bin" --dir .
           ls -l
       - name: Join parts and verify SHA-256
         run: |
           set -euo pipefail
-          cat parts/mac-v1.1.1-part*.bin > campusrun-mac-v1.1.1.zip
-          echo "320785fad2054622b74ba4797b5e5be4bd614eaa613a2f5e1f3bfc5765c24fc5  campusrun-mac-v1.1.1.zip" > SHA256.txt
+          cat parts/mac-v1.2.1-part*.bin > campusrun-mac-v1.2.1.zip
+          echo "d98cfe0a0a65630be2df943b47c78bb9b7bde75201702217759b56b819853e47  campusrun-mac-v1.2.1.zip" > SHA256.txt
           sha256sum -c SHA256.txt
-          ls -l campusrun-mac-v1.1.1.zip
-      - name: Upload assembled full zip to release v1.1.1
+          ls -l campusrun-mac-v1.2.1.zip
+      - name: Upload assembled full zip to release v1.2.1
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          gh release upload v1.1.1 campusrun-mac-v1.1.1.zip --repo "$GITHUB_REPOSITORY" --clobber
+          gh release upload v1.2.1 campusrun-mac-v1.2.1.zip --repo "$GITHUB_REPOSITORY" --clobber
+      - name: Clean up temporary part assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          for p in parts/mac-v1.2.1-part*.bin; do
+            name=$(basename "$p")
+            gh release delete-asset v1.2.1 "$name" --repo "$GITHUB_REPOSITORY" --yes || true
+          done
